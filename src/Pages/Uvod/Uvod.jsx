@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
-import heroImg from "../../Images/hero-soustruzeni.webp";
+import heroImg from "../../Images/hero-ozubeni.webp";
 import materialImg from "../../Images/material.webp";
 import Seo from "../../Components/Seo";
 import { SectionHead, MachineCard, BenefitIcon, CtaBand, ArrowLink } from "../../Components/Blocks";
@@ -126,16 +126,15 @@ const Uvod = () => {
       </section>
 
       {/* STROJE */}
-      <section className="section section--dark">
+      <section className="section">
         <div className="container">
           <div className="section-row">
             <SectionHead
-              dark
               eyebrow="Nový strojní park"
               title="Obrábíme na CNC strojích Hurco"
               text="Rozšířili jsme výrobu o CNC soustruh a dvě vertikální obráběcí centra. Díly vyrobíme rychleji a s opakovatelnou přesností."
             />
-            <ArrowLink to="/technologie" className="arrow-link--light">Všechny technologie</ArrowLink>
+            <ArrowLink to="/technologie">Všechny technologie</ArrowLink>
           </div>
           <div className="machines machines--3">
             {featured.map((m) => (
@@ -146,7 +145,7 @@ const Uvod = () => {
       </section>
 
       {/* PROČ MY */}
-      <section className="section">
+      <section className="section section--tint">
         <div className="container">
           <SectionHead
             eyebrow="Proč VALTES"
@@ -167,7 +166,7 @@ const Uvod = () => {
       </section>
 
       {/* PROCES */}
-      <section className="section section--tint">
+      <section className="section">
         <div className="container">
           <SectionHead eyebrow="Jak spolupracujeme" title="Od výkresu k hotovému dílu" />
           <ol className="steps">

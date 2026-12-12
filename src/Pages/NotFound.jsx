@@ -19,7 +19,7 @@ const NotFound = () => (
         <Link to="/" className="btn btn--primary btn--lg">
           Na úvod <FiArrowRight aria-hidden="true" />
         </Link>
-        <Link to="/kontakt" className="btn btn--ghost btn--lg">Kontakt</Link>
+        <Link to="/kontakt" className="btn btn--outline btn--lg">Kontakt</Link>
       </div>
     </PageHero>
   </>
