@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.b7d09208.css",
-    "main.js": "/static/js/main.d2555ad5.js",
+    "main.css": "/static/css/main.ade74ad6.css",
+    "main.js": "/static/js/main.5854c0c8.js",
+    "static/media/hero-ozubeni.webp": "/static/media/hero-ozubeni.c81fdf264bb64a357362.webp",
     "static/media/cnc-freza-hurco-vm1.webp": "/static/media/cnc-freza-hurco-vm1.ffa7b5d22774e3ebce43.webp",
-    "static/media/hero-soustruzeni.webp": "/static/media/hero-soustruzeni.f878ee5a2c6230af731f.webp",
     "static/media/inter-tight-latin-ext-wght-normal.woff2": "/static/media/inter-tight-latin-ext-wght-normal.e4dd796d16bcc331db6d.woff2",
     "static/media/material.webp": "/static/media/material.cbac97ab56312ee6a4d6.webp",
     "static/media/cnc-freza-hurco-vmx1.webp": "/static/media/cnc-freza-hurco-vmx1.c212d901f9dba5a65691.webp",
@@ -35,11 +35,11 @@
     "static/media/jetbrains-mono-vietnamese-wght-normal.woff2": "/static/media/jetbrains-mono-vietnamese-wght-normal.b8c38c3c8fb199cde7e7.woff2",
     "index.html": "/index.html",
     "static/media/jetbrains-mono-cyrillic-ext-wght-normal.woff2": "/static/media/jetbrains-mono-cyrillic-ext-wght-normal.d539db020336f57425d6.woff2",
-    "main.b7d09208.css.map": "/static/css/main.b7d09208.css.map",
-    "main.d2555ad5.js.map": "/static/js/main.d2555ad5.js.map"
+    "main.ade74ad6.css.map": "/static/css/main.ade74ad6.css.map",
+    "main.5854c0c8.js.map": "/static/js/main.5854c0c8.js.map"
   },
   "entrypoints": [
-    "static/css/main.b7d09208.css",
-    "static/js/main.d2555ad5.js"
+    "static/css/main.ade74ad6.css",
+    "static/js/main.5854c0c8.js"
   ]
 }
