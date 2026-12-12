@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
-import { FaLinkedinIn } from "react-icons/fa";
 import logo from "../../Images/valtes-logo.webp";
 import { company, people, services } from "../../data/site";
 
@@ -15,9 +14,6 @@ export default function Footer() {
           <p>
             Zakázkové obrábění, svařování a zámečnické práce na míru. Kusová i malosériová výroba v Liberci.
           </p>
-          <a className="social" href={company.linkedin} target="_blank" rel="noreferrer" aria-label="VALTES na LinkedInu">
-            <FaLinkedinIn aria-hidden="true" />
-          </a>
         </div>
 
         <div>

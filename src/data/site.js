@@ -36,7 +36,6 @@ export const company = {
     street: "Aloisina výšina 643/130",
     city: "460 15 Liberec",
   },
-  linkedin: "https://www.linkedin.com/company/valtes-s-r-o/",
 };
 
 export const people = [

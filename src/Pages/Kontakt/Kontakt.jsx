@@ -1,9 +1,8 @@
 import React from "react";
-import { FiPhone, FiMail, FiMapPin, FiFileText, FiArrowUpRight } from "react-icons/fi";
-import { FaLinkedinIn } from "react-icons/fa";
+import { FiPhone, FiMail, FiMapPin, FiFileText, FiArrowUpRight, FiSend } from "react-icons/fi";
 import Seo from "../../Components/Seo";
 import { PageHero } from "../../Components/Blocks";
-import { company, people } from "../../data/site";
+import { company, people, primaryContact } from "../../data/site";
 
 const initials = (name) =>
   name
@@ -69,11 +68,11 @@ const Kontakt = () => (
                 <p className="mono">IČO: {company.ico}<br />DIČ: {company.dic}</p>
               </div>
             </div>
-            <a className="info-card info-card--link reveal" href={company.linkedin} target="_blank" rel="noreferrer">
-              <span className="info-card__icon"><FaLinkedinIn aria-hidden="true" /></span>
+            <a className="info-card info-card--link reveal" href={`mailto:${primaryContact.email}?subject=Popt%C3%A1vka`}>
+              <span className="info-card__icon"><FiSend aria-hidden="true" /></span>
               <div>
-                <h3>LinkedIn</h3>
-                <p>Sledujte novinky z naší výroby.</p>
+                <h3>Poptávka</h3>
+                <p>Výkres nebo popis dílu pošlete na {primaryContact.email}.</p>
               </div>
             </a>
           </div>
